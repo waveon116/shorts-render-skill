@@ -1,0 +1,38 @@
+# Node / HyperFrames
+node_modules/
+.npm/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Render outputs (스킬이 호출자 v1/render/에 만드는 것은 본 레포 외부)
+# 본 레포 내부에서 테스트하면 examples/*/render/만 무시
+examples/**/render/
+
+# 환경변수 / 비밀
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# OS
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*

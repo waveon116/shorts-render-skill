@@ -1,0 +1,42 @@
+{
+  "name": "minimal",
+  "video": { "width": 1080, "height": 1920, "fps": 30 },
+  "colors": {
+    "background": "#000000",
+    "caption_primary": "#FFFFFF"
+  },
+  "caption_layers": [
+    {
+      "id": "top1",
+      "color": "#FFFFFF",
+      "weight": "bold",
+      "position": "top-fixed-1",
+      "size_pct": 100
+    },
+    {
+      "id": "bottom",
+      "color": "#FFFFFF",
+      "weight": "bold",
+      "position": "bottom",
+      "background": "rgba(0,0,0,0.6)",
+      "radius": 16,
+      "size_pct": 110
+    }
+  ],
+  "first_cut_template": {
+    "duration_sec": 3,
+    "render_mode": "html_canvas",
+    "background": "#000000",
+    "lines": [
+      { "text": "<title>", "color": "#FFFFFF" }
+    ]
+  },
+  "tts": {
+    "lang": "ko",
+    "rate": 1.2,
+    "engine": "gTTS"
+  },
+  "track_speeds": {
+    "default": [2.0, 4.0]
+  }
+}
